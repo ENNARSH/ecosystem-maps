@@ -1,0 +1,17 @@
+<div id="drivers">
+  <h3>Autisti</h3>
+  <div *ngFor="let driver of drivers" style="margin-bottom:10px;">
+    <strong>{{ driver.name }}</strong>
+    <ul>
+      <li *ngFor="let addr of driver.assigned">{{ addr }}</li>
+    </ul>
+  </div>
+  <button (click)="assignAll()">Assegna ritiri a tutti gli autisti</button>
+</div>
+
+<div id="map"></div>
+
+<h3>Marker selezionati manualmente</h3>
+<ul>
+  <li *ngFor="let addr of selectedAddresses">{{ addr }}</li>
+</ul>
